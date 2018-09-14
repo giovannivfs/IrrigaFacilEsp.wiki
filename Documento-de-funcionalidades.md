@@ -17,3 +17,6 @@ Os comandos serão disparados através de app no celular ou via Web para ligar e
 
 ## Funcionalidade 2 - Requisito 2
 * Sendo um usuário conectado ao equipamento posso enviar comandos através de botões para utilizar as funções do equipamento.
+
+*** Cenário 2 - Atuar com Sucesso
+Dado no momento de ligar o equipamento e o estado do equipamento encontra-se desligado no sistema quando ligo o equipamento através de um botão então o sistema transmite o comando para o equipamento e o equipamento liga ao receber os comandos.
