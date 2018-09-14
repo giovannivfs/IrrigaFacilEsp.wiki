@@ -20,3 +20,20 @@ microcontrolador através de um sinal serial de uma via.
 O interessante neste componente é o protocolo usado para transferir dados entre o
 MCDU e DHT11, pois as leituras do sensor são enviadas usando apena um único fio de
 barramento.
+
+## Higrometro
+
+Um higrômetro, é um instrumento que serve para medir a umidade presente nos gases,
+mais especificamente na atmosfera. É utilizado principalmente em estudos do clima,
+mas também em locais fechados onde a presença de umidade excessiva ou abaixo do
+normal poderia causar danos, por exemplo em peças de museus, documentos de
+bibliotecas e elementos de laboratórios.
+Os higrômetros são compostos, em sua maioria, de substâncias com capacidade de
+absorver a umidade atmosférica. Entre elas estão o cabelo humano e sais de lítio.
+Outra maneira de medir a umidade relativa é calcular a velocidade de evaporação da
+água (psicrômetro). Para isso, dois termômetros idênticos são expostos ao ar: um traz o
+bulbo descoberto; outro tem o bulbo coberto por gaze umedecida. A temperatura do
+segundo termômetro é, pelo arranjo, inferior à do primeiro, porque a água evaporada da
+gaze arrefece o bulbo. Quanto menor a umidade do ar, tanto maior é o arrefecimento da
+gaze. A partir da diferença de leitura entre os dois termômetros, e com a ajuda de uma
+tabela, pode ser encontrado o valor da umidade relativa.
