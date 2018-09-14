@@ -15,4 +15,5 @@ Dado que o equipamento não está conectado a rede quando executo qualquer funç
 ## Requisito 2 - Enviar Comandos para Equipamentos
 Os comandos serão disparados através de app no celular ou via Web para ligar e desligar.
 
-## Funcionalidade 1 - Requisito 2
+## Funcionalidade 2 - Requisito 2
+* Sendo um usuário conectado ao equipamento posso enviar comandos através de botões para utilizar as funções do equipamento.
